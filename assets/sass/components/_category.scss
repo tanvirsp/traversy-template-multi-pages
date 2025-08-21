@@ -1,0 +1,41 @@
+/*Category CSS start*/
+.category-section {
+  padding-top: 120px;
+  padding-bottom: 60px;
+  @media (max-width: 991.98px) {
+      padding-top: 80px;
+  }
+  .category-item {
+    border: 1px solid $black-color;
+    border-radius: 20px;
+    padding: 45px;
+    transition: all linear 0.3s;
+    &:hover {
+      border: 1px solid $primary-color;
+    }
+    @media (max-width: 567.98px) {
+       padding: 25px;
+    }
+
+    .title-icon {
+      margin-bottom: 30px;
+      @media (max-width: 567.98px) {
+         margin-bottom: 15px;
+      }
+      span {
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: $bgcolor;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+    }
+
+  }
+  
+}
+
+/*Category CSS end*/

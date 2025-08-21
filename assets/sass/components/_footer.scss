@@ -1,0 +1,192 @@
+/*Footer CSS start*/
+.footer-section {
+  .footer-bg {
+    background-color: $black-color;
+    padding: 120px 0 35px;
+    @media (max-width: 768px) {
+    padding: 60px 20px;
+    }
+    .footer-widget {
+      .footer-title {
+        color: $white-color;
+        margin-bottom: 30px;
+      }
+      &.newsletter {
+        .form-group {
+          position: relative;
+          input {
+            width: 100%;
+            height: 50px;
+            border: 1px solid transparent;
+            border-radius: 50px;
+            background-color: $form-bg;
+            padding: 0 70px 0 20px;
+            color: $white-color;
+            font-family: Inter;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 22px;
+            transition: all linear 300ms;
+            &:focus {
+              border: 1px solid $primary-color;
+              outline: none;
+            }
+          }
+          .btn-submit {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: $secondary-color;
+            height: 50px;
+            width: 60px;
+            border: 0;
+            border-radius: 0 50px 50px 0;
+            font-size: 18px;
+            cursor: pointer;
+            &:hover{
+              background-color: $primary-color;
+            }
+          }
+
+        }
+        .social-icons {
+          margin-top: 30px;
+          ul {
+            li{
+              display: inline-block;
+              a{
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                color: $secondary-color;
+                background-color: $form-bg;
+                text-align: center;
+                line-height: 50px;
+                transition: all linear 300ms;
+                &:hover {
+                  background-color: $primary-color;
+                  color: $white-color
+                }
+              }
+            }
+          }
+        }
+      }
+      .links {
+        li {
+          padding-bottom: 18px;
+          &:last-child{
+            padding-bottom: 0px;
+          }
+          a {
+            color: $white-color;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 22px;
+            opacity: .8;
+            &:hover {
+              opacity: 1;
+            }
+            @media (max-width: 991.98px) {
+              font-size: 14px;
+              line-height: 17px; 
+            }
+          }
+        }
+      }
+      &.address-widget {
+        .label {
+          color: $white-color;
+          opacity: .8;
+          margin-bottom: 10px;
+        }
+        .title {
+            color: $white-color;
+            padding-bottom: 30px;
+            a {
+              color: $white-color;
+              &:hover {
+                color: $primary-color
+              }
+            }
+        }
+
+      }
+
+      @media (max-width: 768px) {
+        padding: 15px
+      
+      }
+    }
+    .footer-copyright {
+      margin-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.188);
+      padding-top: 20px;
+      font-size: 14px;
+
+      .text {
+        p {
+          color: $white-color;
+          opacity: .8;
+          @media (max-width: 1199.98px) {
+            text-align: center;;
+          }
+        }
+      }
+      .copyright-menu {
+        
+        ul{
+          display: flex;
+          gap: 30px;
+          justify-content: end;
+          @media (max-width: 1199.98px) {
+            justify-content: center;
+          }
+
+          li{
+            a{
+              color: $white-color;
+              opacity: .8;
+            }
+          }
+        }
+      }
+      
+    }
+  }
+}
+/*Footer CSS end*/
+
+
+/*Back to top butotn CSS start*/
+.scroll-to-top {
+  background-color: $primary-color;
+  width: 40px;
+  height: 40px;
+  color: white;
+  border-radius: 5px;
+  border: 0;
+  bottom: -45px;
+  right: 24px;
+  opacity: 0;
+  visibility: hidden;
+  font-size: 15px;
+  z-index: 99;
+  cursor: pointer;
+  transform: all linear 0.3s;
+
+  &:hover {
+    background-color: $black-color
+  }
+}
+
+.scroll-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  bottom: 24px;
+}
+
+/*Back to top butotn CSS end*/
+

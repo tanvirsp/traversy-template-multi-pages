@@ -1,0 +1,70 @@
+/*Banner section CSS*/
+.brand-section {
+  padding-top: 120px;
+  @media (max-width: 991.98px) {
+      padding-top: 80px;
+  }
+  .brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .slick-dots {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 30px;
+    li {
+      button {
+        font-size: 0;
+        height: 12px;
+        width: 12px;
+        border-radius: 50%;
+        border: 1px solid $black-color;
+        background-color: transparent;
+        transition: all linear 0.3s;
+        
+      }
+      &.slick-active {
+        button {
+          border: 1px solid $primary-color;
+          background-color: $primary-color;
+          position: relative;
+         
+        }
+      }
+    }
+  }
+  .arrow {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -90px;
+    transition: all linear 0.3s;
+    z-index: 10;
+    cursor: pointer;
+    &:hover {
+      background-color: $primary-color;
+      color: white
+    }
+    &.arrow-left {
+      left: 50%;
+      transform: translateX(-50%);
+      margin-left: -30px
+     
+    }
+    &.arrow-right {
+      left: 50%;
+      transform: translateX(-50%); 
+      margin-left: 30px
+    }
+  }
+  
+}

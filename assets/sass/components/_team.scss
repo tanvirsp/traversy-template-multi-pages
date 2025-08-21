@@ -1,0 +1,97 @@
+/*Team CSS start*/
+
+.team-section {
+  padding-top: 120px;
+  padding-bottom: 60px;
+
+  @media (max-width: 991.98px) {
+      padding-top: 80px;
+  }
+  .member-item {
+    .member-img {
+      background-color: $bgcolor;
+      padding: 15px 15px 0 15px;
+      border-radius: 15px;
+      position: relative;
+      .icon-box {
+        cursor: pointer;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -20px;
+        margin: auto;
+        width: 45px;
+        height: 45px;
+        background-color: $bgcolor-three;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: all linear 0.3s;
+        p {
+          i {
+            font-size: 20px;
+            transition: all linear 0.3s;
+          }
+        }
+        .social-icons {
+          position: absolute;
+          bottom: 48px;
+          left: 50%;
+          transform: translate(-50%, 0%);
+          margin: auto;
+          background-color: $bg-color-four;
+          padding:  12px 8px;
+          border-radius: 20px;
+          text-align: center;
+          visibility: hidden;
+          opacity: 0;
+          margin-bottom: 20px;
+          transition: all  linear 0.3s;
+          cursor: pointer;
+          li {
+            a {
+              i {
+                color: $white-color;
+                padding: 8px 0;
+                display: inline-block;
+                font-size: 14px;
+              }
+            }
+          }
+        }
+        &:hover {
+           background-color: $bg-color-four;
+          p{
+            i {
+                color: $white-color;
+            }
+          }
+          .social-icons {
+            visibility: visible;
+            opacity: 1;
+            margin-bottom: 0;
+          }
+        }
+      }
+      
+     
+      
+
+
+    }
+    .member-info {
+      margin-top: 36px;
+      p {
+        color: $p-color-two;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        margin-top: 5px
+      }
+    }
+  }
+
+}
+
+/*Team CSS end*/

@@ -1,0 +1,162 @@
+/*Header CSS Start*/
+.header-section {
+  width: 100%;
+  padding: 10px 0 !important;
+  z-index: 999;
+
+  .navbar {
+    .navbar-toggler {
+      width: 45px;
+      height: 45px;
+      padding: 0;
+      border-radius: 50%;
+      border: 1px solid $black-color;
+    }
+
+    @media (max-width:991px) {
+      .navbar-collapse {
+        .navbar-nav {
+          border-top: 1px solid $border-color;
+          padding: 20px;
+          margin-top: 20px;
+
+          .nav-item {
+            text-align: center;
+
+            .nav-link {
+              line-height: 50px;
+
+            }
+          }
+        }
+
+        .header-btn {
+          margin-bottom: 20px;
+          text-align: center;
+        }
+      }
+
+    }
+
+    .navbar-nav {
+      .nav-item {
+        display: inline-block;
+        margin: 0 15px;
+        position: relative;
+
+        .nav-link {
+          color: $black-color;
+          font-family: $font-inter;
+          font-size: 18px;
+          font-weight: 500;
+          line-height: 80px;
+          padding: 0;
+
+          i {
+            font-size: 10px;
+            position: relative;
+            bottom: 2px
+          }
+
+          &:hover {
+            color: $primary-color
+          }
+        }
+
+        .sub-menu {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 240px;
+          background-color: $white-color;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+          visibility: hidden;
+          opacity: 0;
+          margin-top: 15px;
+          transition: all linear .3s;
+
+          li {
+            position: relative;
+
+            a {
+              color: $black-color;
+              font-family: $font-inter;
+              font-size: 18px;
+              font-weight: 500;
+              line-height: 27px;
+              padding: 10px 22px;
+              border-bottom: 1px solid #f5f5f5;
+              width: 100%;
+              transition: all linear 0.3s;
+
+              &:hover {
+                background-color: $primary-color;
+                color: $white-color;
+                border-color: $primary-color;
+              }
+
+              i {
+                font-size: 10px;
+                position: relative;
+                bottom: 2px
+              }
+            }
+
+            &:last-child {
+              a {
+                border-bottom: 0;
+              }
+            }
+
+            .sub-menu {
+              left: 100%;
+              top: 0;
+              background-color: $white-color;
+              box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+              visibility: hidden;
+              opacity: 0;
+            }
+
+            &:hover> {
+              .sub-menu {
+                visibility: visible;
+                opacity: 1;
+                margin: 0;
+              }
+            }
+          }
+        }
+
+        &:hover> {
+          .sub-menu {
+            visibility: visible;
+            opacity: 1;
+            margin: 0;
+          }
+        }
+
+      }
+    }
+  }
+}
+
+
+#header-fixed-height.active-height {
+	display: block;
+	height: 100px;
+  @media (max-width: 991.98px) {
+    height: 67px;
+  }
+}
+
+.sticky-menu {
+	background-color: white;
+	animation: 400ms fadeInDown;
+	box-shadow: 0 2px 20px rgba(25,25,25,0.1);
+	border-radius: 0;
+ 
+	position: fixed;
+	top: 0;
+	left: 0;
+	padding: 0;
+}

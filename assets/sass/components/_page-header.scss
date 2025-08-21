@@ -1,0 +1,32 @@
+/*Page Haader CSS start*/
+.page-header-section {
+  background-color: $bgcolor;
+
+  .header-main {
+    padding: 272px 0 138px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @media (max-width: 1199.98px) {
+      padding: 136px 0 78px;
+    }
+    @media (max-width: 767.98px) {
+       padding: 96px 0 32px;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+   
+
+    .breadcrumb-item {
+      a {
+        font-weight: 600;
+        color: $black-color;
+      }
+    }
+
+
+  }
+}
+
+/*Page Haader CSS end*/
